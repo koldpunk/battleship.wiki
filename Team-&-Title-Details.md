@@ -1,1 +1,1 @@
-Welcome to the battleship wiki!
+Team & title details go here
