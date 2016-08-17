@@ -1,0 +1,1 @@
+Asset details go here
