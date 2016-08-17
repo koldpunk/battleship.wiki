@@ -3,11 +3,11 @@ Battleship is a 2 player game in which each player can place some battleships on
 The aim of the game is to destroy all of the other players ships.
 
 ## Target Platform:
-Windows 10
+Windows 10  
 osX  
 
 ## Visual Style:
-Flat shaded abstract shapes.
+Flat shaded abstract shapes.  
 Limited colour palette.
 
 ## Audio Style:
