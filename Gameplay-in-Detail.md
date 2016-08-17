@@ -1,10 +1,10 @@
 ##- Intro page
   - Start button
-- Screen one:
+##- Screen one:
   - Player one chooses ship placement
-- Screen two:
+##- Screen two:
   - Player two chooses ship placement
-- Screen 3:
+##- Screen 3:
   - Player 1 turn
     - Shows two map
       - Player 1 ship map visible
