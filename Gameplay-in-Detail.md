@@ -1,5 +1,4 @@
-Detailed gameplay content goes here
-
+## Gameplay
 - Intro page
   - Start button
 - Screen one:
