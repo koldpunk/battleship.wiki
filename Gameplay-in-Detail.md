@@ -1,4 +1,4 @@
-- Intro page
+##- Intro page
   - Start button
 - Screen one:
   - Player one chooses ship placement
