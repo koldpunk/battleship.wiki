@@ -5,7 +5,7 @@ Two maps:
 * Player one chooses preferred position on their map       
 * Once player one finish, their map becomes invisible       
 * Player two chooses preferred position on their map  
-* Both Map become invisible.
+* Both Maps become invisible.
 
 ### Screen three:
   - Player 1 turn
