@@ -16,7 +16,7 @@ Limited colour palette.
 Literal SFX
 
 ### Team Details
-- **Dale de Silva** - 2146606  
-- **Alex Le** - 1780506  
-- **Alex Wong** - 100026080  
-- **Adon Anastasios** - 100569585  
+    - **Dale de Silva** - 2146606  
+    - **Alex Le** - 1780506  
+    - **Alex Wong** - 100026080  
+    - **Adon Anastasios** - 100569585  
