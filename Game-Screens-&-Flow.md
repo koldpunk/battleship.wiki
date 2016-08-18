@@ -1,5 +1,3 @@
-# User Flow
-
 ## Intro Page:  
 Start button   
 
@@ -30,13 +28,3 @@ Shows two maps.
 ## End Screen
 ....
 
-
-
-
-
-# Interface Design
-
-## Intro Page:  
-## Setup Screens: 
-## Game Screens:
-## End Screen
