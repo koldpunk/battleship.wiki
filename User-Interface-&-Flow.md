@@ -12,14 +12,14 @@ Shows two maps.
 * Player two chooses preferred position on their map  
 * Both Maps become invisible.
 
-### Game Screens:
+## Game Screens:
 
-## Player One Turn:
+### Player One Turn:
     - Shows two maps
       - Player 1's ships are visible on map for Player 1.
       - Player 2's ships are invisible on map for Player 2.
 
-## Player Two Turn:
+### Player Two Turn:
     - Shows two map
       - Player 1's ships are invisible on map for Player 1.
       - Player 2's ships are visible on map for Player 2.
