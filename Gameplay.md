@@ -4,8 +4,9 @@ The two players are given a turn to place their ships on the map.
 ### Process:
 1. Player is presented with a blank grid.
 2. A preset ship size and orientation is shown.
-3. Player clicks to place the ship on the grid.
-Steps 2 & 3 repeat until all 3 ships are placed.
+3. Player clicks to place the ship on the grid.  
+
+Steps 2 & 3 repeat until all 3 ships are placed.  
 Steps 1, 2 & 3 repeat for each player.
 
 ## Gameplay:
