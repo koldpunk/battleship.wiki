@@ -1,21 +1,13 @@
-### Intro page:  
-Start button   
-### Screen one:  
-Two maps:  
-* Player one chooses preferred position on their map       
-* Once player one finish, their map becomes invisible       
-* Player two chooses preferred position on their map  
-* Both Maps become invisible.
+# Game Setup:
+The two players are given a turn to place their ships on the map.
 
-### Screen three:
-  - Player 1 turn
-    - Shows two map
-      - Player 1 ship map visible
-      - Player 2 ship map invisible
-  - Player 2 turn
-    - Shows two map
-      - Player 1 ship map invisible
-      - Player 2 ship map visible
+## Process:
+Player 1 is presented with a blank grid and a ship
+
+
+#Gameplay:
+The two players take turns firing missiles at the others map until all ships are destroyed.
+
   - Player 1 chooses correct spot:
     - Player two map will show the spot player 1 chooses as hit (different colour or symbol)
   - Player 1 chooses wrong spot:
