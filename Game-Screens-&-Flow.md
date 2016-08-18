@@ -6,7 +6,7 @@ Start button
 Shows two maps.
 ### Player One Setup:
 * Player one chooses preferred ship position on their map       
-* Once player one finish, their map becomes invisible       
+* Once player one finish, their map becomes invisible
 ### Player Two Setup:
 * Player two chooses preferred position on their map  
 * Both Maps become invisible.
