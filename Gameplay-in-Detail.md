@@ -1,10 +1,13 @@
 ### Intro page:  
- -Start button  
+Start button   
 ### Screen one:  
- -Player one chooses ship placement  
-### Screen two:  
- -Player two chooses ship placement  
-###Screen three:  
+Two maps:  
+* Player one chooses preferred position on their map       
+* Once player one finish, their map becomes invisible       
+* Player two chooses preferred position on their map  
+* Both Map become invisible.
+
+### Screen three:
   - Player 1 turn
     - Shows two map
       - Player 1 ship map visible
