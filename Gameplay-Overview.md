@@ -7,8 +7,8 @@ Windows 10
 osX  
 
 ## Visual Style:
-Flat shaded abstract shapes.  
+Flat shaded literal icons.  
 Limited colour palette.
 
 ## Audio Style:
-Abstract, non-literal SFX
+Literal SFX
