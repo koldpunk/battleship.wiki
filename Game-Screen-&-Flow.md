@@ -1,7 +1,7 @@
 ## Intro Page:  
 Start button   
 
-
+  
 ## Setup Screens: 
 Shows two maps.
 ### Player One Setup:
@@ -12,7 +12,7 @@ Shows two maps.
 * Player two chooses preferred position on their map  
 * Both Maps become invisible.
 
-
+  
 
 ## Game Screens:
 ### Player One Turn:
@@ -30,7 +30,7 @@ Shows two maps.
   - Player 1 chooses wrong spot:
     - Player two map will show the spot player 1 chooses as miss (different colour or symbol)
 
-
+  
 ## End Screen
 ....
 
