@@ -1,4 +1,4 @@
-Battleship User Interface Design Document Design by 100026080
+Battleship User Interface Design Document(*Only include simple design) Design by 100026080
 
 # User Interface
 ## Interface 00
