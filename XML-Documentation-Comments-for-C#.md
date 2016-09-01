@@ -1,5 +1,5 @@
 # XML Documentation Comments (C# Programming Guide)
-https://msdn.microsoft.com/en-us/library/fsbx0t7x.aspx
+For more detail: https://msdn.microsoft.com/en-us/library/fsbx0t7x.aspx
 
 In Visual C# you can create documentation for your code by including XML elements in special comment fields (indicated by triple slashes) in the source code directly before the code block to which the comments refer, for example:
 
