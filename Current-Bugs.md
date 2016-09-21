@@ -4,3 +4,4 @@
 
 ### Game screen
    * When you fire at a place that been hit. the score will increment **_(Alex Le, can you please clarify the above points.
+   * hit area of map is too high
