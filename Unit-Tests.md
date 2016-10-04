@@ -23,13 +23,13 @@ Here is a list of unit tests that we are creating. Each unit test will have it's
           b. Call CurrentState and check it returns "Menu" screen
           c. repeat for other screen types
 
-- AddNewState
+- AddNewState - **DONE**
 
         1. Create game
         2. Add a new state
         3. check state exists by calling ??
 
-- SwitchState
+- SwitchState - **DONE**
 
         1. Create game
         2. add necessary states
@@ -38,7 +38,7 @@ Here is a list of unit tests that we are creating. Each unit test will have it's
         5. call SwitchState to change to state 2
         6. call CurrentState to check it is state 2
 
-- EndCurrentState
+- EndCurrentState - **DONE**
 
         1. Create game
         2. add necessary states
