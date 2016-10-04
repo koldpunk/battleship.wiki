@@ -8,6 +8,7 @@
 ### GameController.cs
 
 Line:
-    UtilityFunctions.Message = "";
-    // BUG : DALE - Removed this as it was causing an exception in the tests but not in actual build - seems to have no purpose.
+
+       UtilityFunctions.Message = "";
+       // BUG : DALE - Removed this as it was causing an exception in the tests but not in actual build - seems to have no purpose.
    
