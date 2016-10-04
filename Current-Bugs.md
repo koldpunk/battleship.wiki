@@ -1,6 +1,6 @@
 ### Ship Placement screen
-   * hit area of map is too high. (Alex W)
-   * Buttons to switch a ship between horz and vert. (Dale)
+   * **FIXED** - hit area of map is too high. - **(Dale)**
+   * **FIXED** - Buttons to switch a ship between horz and vert. - **(Dale) - _Though the ship doesn't rotate until replaced_**
 
 ### Game screen
    * When you fire at a place that been hit, the score will increment. (Adon)
